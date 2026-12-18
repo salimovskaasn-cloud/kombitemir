@@ -580,7 +580,17 @@
         </header>
 
         <div class="gallery__grid">
-          <button class="gallery-item gallery-item--a gallery-item--lead reveal" type="button" data-gallery-index="0" aria-haspopup="dialog" aria-label="Şəkli böyüt: Santexnika Mətbəx altında boru birləşmələrinin yoxlanması" style="--delay:0ms">
+          <button class="gallery-item gallery-item--a gallery-item--lead reveal" type="button" data-gallery-index="0" aria-haspopup="dialog" aria-label="Şəkli böyüt: Kombi Divar tipli kombiyə texniki xidmət" style="--delay:0ms">
+            <img src="assets/images/boiler-repair.webp" width="735" height="490" loading="lazy" decoding="async" alt="Usta divar tipli kombinin klapanları üzərində açar ilə işləyir" data-i18n-alt="gallery.items.3.alt">
+            <span class="gallery-item__overlay" aria-hidden="true"></span>
+            <span class="gallery-item__open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
+            <span class="gallery-item__cap">
+              <span class="gallery-item__tag" data-i18n="gallery.items.3.tag">Kombi</span>
+              <span class="gallery-item__title" data-i18n="gallery.items.3.title">Divar tipli kombiyə texniki xidmət</span>
+            </span>
+          </button>
+
+          <button class="gallery-item gallery-item--b reveal" type="button" data-gallery-index="1" aria-haspopup="dialog" aria-label="Şəkli böyüt: Santexnika Mətbəx altında boru birləşmələrinin yoxlanması" style="--delay:80ms">
             <img src="assets/images/plumbing-sink.webp" width="736" height="414" loading="lazy" decoding="async" alt="Santexnik mətbəx altındakı boru birləşmələrini yoxlayır" data-i18n-alt="gallery.items.0.alt">
             <span class="gallery-item__overlay" aria-hidden="true"></span>
             <span class="gallery-item__open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
@@ -590,7 +600,7 @@
             </span>
           </button>
 
-          <button class="gallery-item gallery-item--b reveal" type="button" data-gallery-index="1" aria-haspopup="dialog" aria-label="Şəkli böyüt: Boyler Boylerin təmizlənməsi və suyun boşaldılması" style="--delay:80ms">
+          <button class="gallery-item gallery-item--c gallery-item--lead reveal" type="button" data-gallery-index="2" aria-haspopup="dialog" aria-label="Şəkli böyüt: Boyler Boylerin təmizlənməsi və suyun boşaldılması" style="--delay:0ms">
             <img src="assets/images/water-heater-drain.webp" width="736" height="460" loading="lazy" decoding="async" alt="Boylerin klapanından su vedrəyə axıdılır" data-i18n-alt="gallery.items.1.alt">
             <span class="gallery-item__overlay" aria-hidden="true"></span>
             <span class="gallery-item__open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
@@ -600,23 +610,13 @@
             </span>
           </button>
 
-          <button class="gallery-item gallery-item--c gallery-item--lead reveal" type="button" data-gallery-index="2" aria-haspopup="dialog" aria-label="Şəkli böyüt: Santexnika Boru birləşməsində nasazlığın aşkarlanması" style="--delay:0ms">
+          <button class="gallery-item gallery-item--d reveal" type="button" data-gallery-index="3" aria-haspopup="dialog" aria-label="Şəkli böyüt: Santexnika Boru birləşməsində nasazlığın aşkarlanması" style="--delay:80ms">
             <img src="assets/images/pipe-leak.webp" width="736" height="736" loading="lazy" decoding="async" alt="Santexnika borusunun birləşməsindən su damcılayır, arxada usta əlləri görünür" data-i18n-alt="gallery.items.2.alt">
             <span class="gallery-item__overlay" aria-hidden="true"></span>
             <span class="gallery-item__open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
             <span class="gallery-item__cap">
               <span class="gallery-item__tag" data-i18n="gallery.items.2.tag">Santexnika</span>
               <span class="gallery-item__title" data-i18n="gallery.items.2.title">Boru birləşməsində nasazlığın aşkarlanması</span>
-            </span>
-          </button>
-
-          <button class="gallery-item gallery-item--d reveal" type="button" data-gallery-index="3" aria-haspopup="dialog" aria-label="Şəkli böyüt: Kombi Divar tipli kombiyə texniki xidmət" style="--delay:80ms">
-            <img src="assets/images/boiler-repair.webp" width="735" height="490" loading="lazy" decoding="async" alt="Usta divar tipli kombinin klapanları üzərində açar ilə işləyir" data-i18n-alt="gallery.items.3.alt">
-            <span class="gallery-item__overlay" aria-hidden="true"></span>
-            <span class="gallery-item__open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
-            <span class="gallery-item__cap">
-              <span class="gallery-item__tag" data-i18n="gallery.items.3.tag">Kombi</span>
-              <span class="gallery-item__title" data-i18n="gallery.items.3.title">Divar tipli kombiyə texniki xidmət</span>
             </span>
           </button>
 
@@ -878,13 +878,58 @@
   <script src="assets/js/i18n.js?v=2" defer></script>
   <script src="assets/js/main.js?v=2" defer></script>
   <script>
-    /* Keep the services headline in sync even if the locale files are cached */
-    document.addEventListener("DOMContentLoaded", function () {
-      var t = window.TRANSLATIONS || {};
-      if (t.az && t.az.services) t.az.services.title = "Kombi düzəltməsi, <em>quraşdırılması və təmizlənməsi</em>";
-      if (t.ru && t.ru.services) t.ru.services.title = "Ремонт, установка и <em>чистка котлов</em>";
-      if (t.en && t.en.services) t.en.services.title = "Combi boiler repair, installation and <em>cleaning</em>";
-    });
+    /* Services headline = first thing visitors see.
+       Forces the correct text on first load and on every language switch,
+       even if assets/js/locales/*.js still hold an older headline. */
+    (function () {
+      var H = {
+        az: "Kombi düzəltməsi, <em>quraşdırılması və təmizlənməsi</em>",
+        ru: "Ремонт, <em>установка и чистка</em> отопительных котлов",
+        en: "Combi boiler repair, <em>installation and cleaning</em>"
+      };
+      var el = document.getElementById("services-title");
+      var norm = function (s) { return String(s || "").replace(/\s+/g, " ").trim(); };
+      var plain = function (html) {
+        var d = document.createElement("div");
+        d.innerHTML = html;
+        return norm(d.textContent);
+      };
+      var T = { az: plain(H.az), ru: plain(H.ru), en: plain(H.en) };
+
+      function patchData() {
+        var t = window.TRANSLATIONS || {};
+        ["az", "ru", "en"].forEach(function (l) {
+          if (t[l] && t[l].services) t[l].services.title = H[l];
+        });
+      }
+
+      function curLang() {
+        var b = document.querySelector(".lang-btn[aria-pressed='true']") ||
+                document.querySelector(".lang-btn.is-active");
+        var l = (b && b.getAttribute("data-lang")) || document.documentElement.lang || "az";
+        return H[l] ? l : "az";
+      }
+
+      var mo = null;
+      function watch() {
+        if (mo && el) mo.observe(el, { childList: true, characterData: true, subtree: true });
+      }
+      function enforce() {
+        if (!el) return;
+        var now = norm(el.textContent);
+        if (!now || now === T.az || now === T.ru || now === T.en) return;
+        if (mo) mo.disconnect();
+        el.innerHTML = H[curLang()];
+        watch();
+      }
+
+      if (el && window.MutationObserver) {
+        mo = new MutationObserver(enforce);
+        watch();
+      }
+      document.addEventListener("DOMContentLoaded", function () { patchData(); enforce(); });
+      window.addEventListener("load", function () { patchData(); enforce(); });
+    })();
   </script>
 </body>
 </html>
