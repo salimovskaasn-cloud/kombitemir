@@ -48,6 +48,17 @@
   <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/images/boiler-repair.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/styles.css?v=2">
+  <style>
+    /* Hero watermark "TERMORA." removed in both dark and light themes */
+    .hero__watermark { display: none !important; }
+
+    /* Smooth, prompt entrance of the hero photo and content on page load */
+    .hero__bg { animation-duration: 1.05s; }
+    .anim { animation-duration: 0.72s; }
+    @media (prefers-reduced-motion: reduce) {
+      .hero__bg { animation: none !important; opacity: 1; transform: none; }
+    }
+  </style>
 
   <script>
     (function () {
@@ -204,18 +215,17 @@
     <section class="hero" id="home" aria-labelledby="hero-title">
       <img class="hero__bg" src="assets/images/boiler-repair.webp" width="735" height="490" alt="TERMORA ustası divar tipli kombinin qoşulmalarına açar ilə texniki xidmət göstərir" data-i18n-alt="hero.imageAlt" fetchpriority="high" decoding="async">
       <span class="hero__shade" aria-hidden="true"></span>
-      <div class="hero__watermark" aria-hidden="true">TERMORA.</div>
 
       <div class="hero__inner container">
         <div class="hero__content">
           <div class="hero__main">
-            <p class="eyebrow eyebrow--light anim" style="--d:.12s">
+            <p class="eyebrow eyebrow--light anim" style="--d:.05s">
               <span class="eyebrow__dot" aria-hidden="true"></span>
               <span data-i18n="hero.eyebrow">BAKI • İSTİLİK VƏ SANTEXNİKA</span>
             </p>
-            <h1 class="hero__title anim" id="hero-title" style="--d:.2s" data-i18n="hero.title">İstilik və santexnika üçün peşəkar həllər</h1>
-            <p class="hero__subtitle anim" style="--d:.3s" data-i18n="hero.subtitle">Eviniz üçün istilik sistemlərinin və su qızdırıcılarının quraşdırılması, texniki xidməti və təmizlənməsi.</p>
-            <div class="hero__actions anim" style="--d:.38s">
+            <h1 class="hero__title anim" id="hero-title" style="--d:.12s" data-i18n="hero.title">İstilik və santexnika üçün peşəkar həllər</h1>
+            <p class="hero__subtitle anim" style="--d:.2s" data-i18n="hero.subtitle">Eviniz üçün istilik sistemlərinin və su qızdırıcılarının quraşdırılması, texniki xidməti və təmizlənməsi.</p>
+            <div class="hero__actions anim" style="--d:.28s">
               <a class="btn btn--light btn--lg" href="#services">
                 <span data-i18n="hero.ctaPrimary">Xidmətlərimiz</span>
                 <span class="btn__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
@@ -226,7 +236,7 @@
             </div>
           </div>
 
-          <aside class="hero__badge anim" style="--d:.46s">
+          <aside class="hero__badge anim" style="--d:.34s">
             <span class="hero__badge-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.3 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15.7 12 21 12 21Z"/><circle cx="12" cy="10.4" r="2.4"/></svg>
             </span>
@@ -238,7 +248,7 @@
         </div>
 
         <div class="hero__strip">
-          <a class="hero-chip anim" href="#service-boiler-install" style="--d:.52s">
+          <a class="hero-chip anim" href="#service-boiler-install" style="--d:.4s">
             <span class="hero-chip__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="4"/><circle cx="12" cy="12.5" r="3"/><path d="M9 17.8h6M9 7h6"/></svg>
             </span>
@@ -248,7 +258,7 @@
             </span>
             <span class="hero-chip__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
           </a>
-          <a class="hero-chip anim" href="#service-heating-clean" style="--d:.58s">
+          <a class="hero-chip anim" href="#service-heating-clean" style="--d:.46s">
             <span class="hero-chip__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M12 3c1.8 2.4 4.4 4.3 4.4 7.7a4.4 4.4 0 0 1-8.8 0c0-1.4.5-2.5 1.3-3.6.2 1.3.8 2.1 1.7 2.6C10.4 7.8 10.6 5.3 12 3Z"/><path d="M4 20h16"/></svg>
             </span>
@@ -258,7 +268,7 @@
             </span>
             <span class="hero-chip__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
           </a>
-          <a class="hero-chip anim" href="#service-radiator-install" style="--d:.64s">
+          <a class="hero-chip anim" href="#service-radiator-install" style="--d:.52s">
             <span class="hero-chip__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="2.5"/><path d="M8 6v12M12 6v12M16 6v12M7 18v2.5M17 18v2.5M6.5 3.5v2.5M17.5 3.5v2.5"/></svg>
             </span>
@@ -268,7 +278,7 @@
             </span>
             <span class="hero-chip__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
           </a>
-          <a class="hero-chip anim" href="#service-plumbing" style="--d:.7s">
+          <a class="hero-chip anim" href="#service-plumbing" style="--d:.58s">
             <span class="hero-chip__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5 5L4 17l3 3 5.5-5.5a4 4 0 0 0 5-5l-2.3 2.3-2.2-.5-.5-2.2 2-2.6Z"/><path d="M16 5l3-2M19 8l2-1"/></svg>
             </span>
