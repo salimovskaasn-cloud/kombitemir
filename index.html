@@ -307,7 +307,7 @@
         <header class="section-head">
           <div class="section-head__main">
             <p class="eyebrow reveal"><span class="eyebrow__num">01</span><span data-i18n="services.eyebrow">XİDMƏTLƏR</span></p>
-            <h2 class="section-title reveal" id="services-title" style="--delay:60ms" data-i18n-html="services.title">Kombi düzəltməsi, <em>quraşdırılması və təmizlənməsi</em></h2>
+            <h2 class="section-title reveal" id="services-title" style="--delay:60ms" data-i18n-html="services.title">Kombinin təmiri, <em>quraşdırılması və təmizlənməsi</em></h2>
           </div>
           <p class="section-lead reveal" style="--delay:140ms" data-i18n="services.lead">Su qızdırıcısından istilik sisteminə qədər hər işi əvvəlcədən planlaşdırır, səliqəli və dəqiq yerinə yetiririk.</p>
         </header>
@@ -878,13 +878,48 @@
   <script src="assets/js/i18n.js?v=2" defer></script>
   <script src="assets/js/main.js?v=2" defer></script>
   <script>
-    /* Keep the services headline in sync even if the locale files are cached */
-    document.addEventListener("DOMContentLoaded", function () {
-      var t = window.TRANSLATIONS || {};
-      if (t.az && t.az.services) t.az.services.title = "Kombi düzəltməsi, <em>quraşdırılması və təmizlənməsi</em>";
-      if (t.ru && t.ru.services) t.ru.services.title = "Ремонт, установка и <em>чистка котлов</em>";
-      if (t.en && t.en.services) t.en.services.title = "Combi boiler repair, installation and <em>cleaning</em>";
-    });
+    /* Services headline (first section of the page).
+       Forces the correct text in AZ / RU / EN, no matter when or how the language files apply their own text. */
+    (function () {
+      var TITLES = {
+        az: "Kombinin təmiri, <em>quraşdırılması və təmizlənməsi</em>",
+        ru: "Ремонт, установка и <em>чистка котлов</em>",
+        en: "Combi boiler repair, installation and <em>cleaning</em>"
+      };
+
+      function currentLang() {
+        var b = document.querySelector(".lang-btn.is-active[data-lang], .lang-btn[aria-pressed='true'][data-lang]");
+        var l = (b ? b.getAttribute("data-lang") : document.documentElement.lang) || "az";
+        l = l.slice(0, 2).toLowerCase();
+        return TITLES[l] ? l : "az";
+      }
+
+      function patchDictionaries() {
+        var t = window.TRANSLATIONS || {};
+        Object.keys(TITLES).forEach(function (k) {
+          if (t[k] && t[k].services) t[k].services.title = TITLES[k];
+        });
+      }
+
+      function applyTitle() {
+        var h = document.getElementById("services-title");
+        var want = TITLES[currentLang()];
+        if (h && h.innerHTML !== want) h.innerHTML = want;
+      }
+
+      function sync() { patchDictionaries(); applyTitle(); }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        sync();
+        if (!window.MutationObserver) return;
+        var h = document.getElementById("services-title");
+        if (h) new MutationObserver(applyTitle).observe(h, { childList: true, characterData: true, subtree: true });
+        new MutationObserver(applyTitle).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+        var sw = document.querySelector(".lang-switch");
+        if (sw) new MutationObserver(applyTitle).observe(sw, { attributes: true, subtree: true, attributeFilter: ["class", "aria-pressed"] });
+      });
+      window.addEventListener("load", sync);
+    })();
   </script>
 </body>
 </html>
