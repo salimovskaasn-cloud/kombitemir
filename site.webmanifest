@@ -1,0 +1,16 @@
+{
+  "name": "TERMORA — İstilik və Santexnika",
+  "short_name": "TERMORA",
+  "description": "Bakıda istilik sistemləri, su qızdırıcıları, radiatorlar və santexnika xidmətləri.",
+  "lang": "az",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1110",
+  "theme_color": "#111413",
+  "icons": [
+    { "src": "assets/icons/favicon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "assets/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
