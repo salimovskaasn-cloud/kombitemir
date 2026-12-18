@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Radiator replacement blueprint</title>
+  <desc id="desc">Stylised illustration showing an old dark cast-iron radiator on the left being replaced by a new white panel radiator on the right, with a copper arrow between them.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9e1d4"/>
+      <stop offset=".55" stop-color="#e2d8c9"/>
+      <stop offset="1" stop-color="#d2c6b4"/>
+    </linearGradient>
+    <linearGradient id="panel2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#f7f4ed"/>
+      <stop offset="1" stop-color="#e1dacd"/>
+    </linearGradient>
+    <linearGradient id="groove2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b9b3a8" stop-opacity=".08"/>
+      <stop offset=".45" stop-color="#9a9488" stop-opacity=".72"/>
+      <stop offset=".6" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#c8c1b5" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="oldIron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a514c"/>
+      <stop offset=".5" stop-color="#2a2f2c"/>
+      <stop offset="1" stop-color="#171b19"/>
+    </linearGradient>
+    <linearGradient id="oldCol" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#202421"/>
+      <stop offset=".35" stop-color="#59615b"/>
+      <stop offset=".65" stop-color="#343a36"/>
+      <stop offset="1" stop-color="#171b19"/>
+    </linearGradient>
+    <linearGradient id="copper2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f4a22"/>
+      <stop offset=".28" stop-color="#e59a62"/>
+      <stop offset=".55" stop-color="#c56c36"/>
+      <stop offset=".8" stop-color="#f1b27f"/>
+      <stop offset="1" stop-color="#9b5327"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3b183"/>
+      <stop offset=".5" stop-color="#e07a3f"/>
+      <stop offset="1" stop-color="#b75624"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff8ee" stop-opacity=".9"/>
+      <stop offset=".55" stop-color="#e07a3f" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#e07a3f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b211e" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots2" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1b211e" fill-opacity=".1"/>
+    </pattern>
+    <filter id="shadow2" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#2a2118" flood-opacity=".22"/>
+    </filter>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg2)"/>
+  <rect width="1200" height="800" fill="url(#grid2)"/>
+  <rect x="0" y="0" width="410" height="800" fill="url(#dots2)" opacity=".75"/>
+  <circle cx="840" cy="380" r="350" fill="url(#glow2)"/>
+  <circle cx="840" cy="380" r="268" fill="none" stroke="#1b211e" stroke-opacity=".1" stroke-width="1.5" stroke-dasharray="3 9"/>
+
+  <!-- floor line -->
+  <path d="M80 648H1120" stroke="#1b211e" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M80 668H1120" stroke="#1b211e" stroke-opacity=".07" stroke-width="1"/>
+
+  <!-- soft back panel for old side -->
+  <path d="M82 188H392V604H82Z" fill="#1b211e" fill-opacity=".045" stroke="#1b211e" stroke-opacity=".12" stroke-dasharray="6 8"/>
+
+  <!-- OLD RADIATOR left -->
+  <g opacity=".96">
+    <ellipse cx="252" cy="620" rx="190" ry="22" fill="#1b211e" opacity=".32" filter="url(#soft2)"/>
+    <!-- old feet -->
+    <path d="M162 560H186V638H150Q146 620 162 606Z" fill="#232825"/>
+    <path d="M318 560H342L354 606Q370 620 366 638H330Z" fill="#232825"/>
+    <!-- old radiator columns -->
+    <g fill="url(#oldCol)" stroke="#0f1211" stroke-width="2">
+      <rect x="142" y="288" width="36" height="268" rx="18"/>
+      <rect x="172" y="270" width="38" height="288" rx="19"/>
+      <rect x="204" y="282" width="38" height="278" rx="19"/>
+      <rect x="236" y="270" width="38" height="288" rx="19"/>
+      <rect x="268" y="282" width="38" height="278" rx="19"/>
+      <rect x="300" y="270" width="38" height="288" rx="19"/>
+      <rect x="330" y="288" width="36" height="268" rx="18"/>
+    </g>
+    <!-- highlights on columns -->
+    <g stroke="#ffffff" stroke-opacity=".18" stroke-width="4" stroke-linecap="round">
+      <path d="M188 300V528"/><path d="M220 310V530"/><path d="M252 300V528"/><path d="M284 310V530"/><path d="M316 300V528"/>
+    </g>
+    <!-- rust patina accents -->
+    <g fill="#c87640" opacity=".82">
+      <circle cx="190" cy="542" r="7"/><circle cx="252" cy="550" r="4"/><circle cx="316" cy="538" r="6"/><circle cx="160" cy="512" r="3"/>
+    </g>
+    <!-- top & bottom headers -->
+    <rect x="132" y="258" width="242" height="26" rx="13" fill="url(#oldIron)" stroke="#0f1211" stroke-width="2"/>
+    <rect x="132" y="548" width="242" height="26" rx="13" fill="url(#oldIron)" stroke="#0f1211" stroke-width="2"/>
+    <!-- old valve -->
+    <circle cx="374" cy="580" r="20" fill="#1b211e"/>
+    <circle cx="374" cy="580" r="12" fill="none" stroke="#c87640" stroke-width="4"/>
+    <path d="M374 560V600M354 580H394" stroke="#c87640" stroke-width="4" stroke-linecap="round"/>
+    <!-- little old tag x -->
+    <g transform="translate(302 190)">
+      <circle cx="0" cy="0" r="24" fill="#1b211e"/>
+      <path d="M-8 -8L8 8M8 -8L-8 8" stroke="#f3b183" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- ARROW middle -->
+  <g>
+    <path d="M456 404H636" stroke="#1b211e" stroke-opacity=".18" stroke-width="10" stroke-linecap="round" transform="translate(0 12)"/>
+    <path d="M456 404H632" stroke="url(#arrowGrad)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M610 368L662 404L610 440Z" fill="url(#arrowGrad)"/>
+    <circle cx="456" cy="404" r="22" fill="#f3eee4" stroke="#e07a3f" stroke-width="5"/>
+    <circle cx="456" cy="404" r="7" fill="#e07a3f"/>
+    <g stroke="#1b211e" stroke-opacity=".3" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 10">
+      <path d="M452 468H648"/>
+    </g>
+  </g>
+
+  <!-- NEW RADIATOR right -->
+  <!-- pipes -->
+  <g fill="none" stroke="url(#copper2)" stroke-width="16" stroke-linecap="round">
+    <path d="M738 512V592Q738 626 700 626H650"/>
+    <path d="M998 512V600Q998 626 1024 626H1080"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="3.5" stroke-linecap="round">
+    <path d="M734 526V590"/><path d="M994 526V598"/>
+  </g>
+  <g>
+    <rect x="720" y="544" width="36" height="30" rx="8" fill="#c9763e" stroke="#7e431f" stroke-width="2.5"/>
+    <rect x="727" y="533" width="22" height="16" rx="5" fill="#f3eee4" stroke="#7e431f" stroke-width="2.5"/>
+    <rect x="980" y="544" width="36" height="30" rx="8" fill="#c9763e" stroke="#7e431f" stroke-width="2.5"/>
+    <rect x="987" y="533" width="22" height="16" rx="5" fill="#f3eee4" stroke="#7e431f" stroke-width="2.5"/>
+  </g>
+
+  <!-- shadow -->
+  <rect x="696" y="230" width="360" height="304" rx="24" fill="#2a2118" opacity=".3" filter="url(#soft2)" transform="translate(24 28)"/>
+  <!-- brackets -->
+  <rect x="752" y="202" width="22" height="40" rx="6" fill="#1b211e" fill-opacity=".72"/>
+  <rect x="1018" y="202" width="22" height="40" rx="6" fill="#1b211e" fill-opacity=".72"/>
+  <!-- body -->
+  <g filter="url(#shadow2)">
+    <rect x="684" y="220" width="386" height="292" rx="22" fill="url(#panel2)" stroke="#bdb6aa" stroke-width="2.5"/>
+  </g>
+  <rect x="684" y="220" width="30" height="292" rx="15" fill="#f3efe7" stroke="#c8c1b6" stroke-width="2"/>
+  <rect x="1040" y="220" width="30" height="292" rx="15" fill="#ebe5db" stroke="#c8c1b6" stroke-width="2"/>
+  <rect x="720" y="228" width="316" height="13" rx="6.5" fill="#d8d2c7" opacity=".55"/>
+  <!-- sections -->
+  <g>
+    <rect x="742" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+    <rect x="778" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+    <rect x="814" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+    <rect x="850" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+    <rect x="886" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+    <rect x="922" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+    <rect x="958" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+    <rect x="994" y="250" width="10" height="226" rx="5" fill="url(#groove2)"/>
+  </g>
+  <path d="M724 260V478" stroke="#ffffff" stroke-opacity=".85" stroke-width="5" stroke-linecap="round"/>
+  <!-- connection dots -->
+  <circle cx="738" cy="512" r="14" fill="#1b211e"/><circle cx="738" cy="512" r="6.5" fill="#e07a3f"/>
+  <circle cx="998" cy="512" r="14" fill="#1b211e"/><circle cx="998" cy="512" r="6.5" fill="#e07a3f"/>
+
+  <!-- decorative marks -->
+  <g stroke="#1b211e" stroke-opacity=".36" stroke-width="2.5" stroke-linecap="round">
+    <path d="M1076 170H1100M1088 158V182"/>
+    <path d="M560 204H578M569 195V213"/>
+  </g>
+  <circle cx="108" cy="126" r="8" fill="#e07a3f"/>
+  <circle cx="1122" cy="486" r="6" fill="#1b211e" fill-opacity=".5"/>
+  <path d="M84 712H330" stroke="#1b211e" stroke-opacity=".16" stroke-width="2" stroke-linecap="round"/>
+  <path d="M84 730H220" stroke="#1b211e" stroke-opacity=".1" stroke-width="2" stroke-linecap="round"/>
+</svg>

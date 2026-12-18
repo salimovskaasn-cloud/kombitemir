@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Heating system flushing blueprint</title>
+  <desc id="desc">Stylised technical illustration of a heating pipe cutaway with clean water, air bubbles, a pressure gauge and a radiator, representing heating system flushing.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eee6da"/>
+      <stop offset=".55" stop-color="#e5dccd"/>
+      <stop offset="1" stop-color="#d7ccbb"/>
+    </linearGradient>
+    <linearGradient id="copper3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8f4a22"/>
+      <stop offset=".25" stop-color="#e8a169"/>
+      <stop offset=".5" stop-color="#c16a34"/>
+      <stop offset=".78" stop-color="#f1b27f"/>
+      <stop offset="1" stop-color="#9b5327"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9d6d2"/>
+      <stop offset=".45" stop-color="#7ea9a6"/>
+      <stop offset="1" stop-color="#4f7d7b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".75"/>
+      <stop offset=".35" stop-color="#ffffff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="panel3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#f7f3ec"/>
+      <stop offset="1" stop-color="#e3dcd0"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e07a3f" stop-opacity=".3"/>
+      <stop offset=".65" stop-color="#e07a3f" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#e07a3f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid3" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b211e" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots3" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1b211e" fill-opacity=".11"/>
+    </pattern>
+    <filter id="shadow3" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#2a2118" flood-opacity=".22"/>
+    </filter>
+    <filter id="soft3" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <marker id="arrowCopper" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1L9 5L0 9Z" fill="#e07a3f"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg3)"/>
+  <rect width="1200" height="800" fill="url(#grid3)"/>
+  <rect x="0" y="470" width="1200" height="330" fill="url(#dots3)" opacity=".7"/>
+  <circle cx="590" cy="420" r="360" fill="url(#glow3)"/>
+  <circle cx="590" cy="420" r="300" fill="none" stroke="#1b211e" stroke-opacity=".1" stroke-width="1.5" stroke-dasharray="3 9"/>
+
+  <!-- floor line -->
+  <path d="M80 654H1120" stroke="#1b211e" stroke-opacity=".22" stroke-width="2"/>
+
+  <!-- RADIATOR on right -->
+  <ellipse cx="966" cy="624" rx="150" ry="20" fill="#1b211e" opacity=".25" filter="url(#soft3)"/>
+  <g filter="url(#shadow3)">
+    <rect x="846" y="214" width="240" height="292" rx="20" fill="url(#panel3)" stroke="#bdb6aa" stroke-width="2.5"/>
+  </g>
+  <rect x="846" y="214" width="26" height="292" rx="13" fill="#f3efe7" stroke="#c8c1b6" stroke-width="2"/>
+  <rect x="1060" y="214" width="26" height="292" rx="13" fill="#ebe5db" stroke="#c8c1b6" stroke-width="2"/>
+  <g>
+    <rect x="892" y="244" width="9" height="228" rx="4.5" fill="#b3ada1" fill-opacity=".55"/>
+    <rect x="924" y="244" width="9" height="228" rx="4.5" fill="#b3ada1" fill-opacity=".55"/>
+    <rect x="956" y="244" width="9" height="228" rx="4.5" fill="#b3ada1" fill-opacity=".55"/>
+    <rect x="988" y="244" width="9" height="228" rx="4.5" fill="#b3ada1" fill-opacity=".55"/>
+    <rect x="1020" y="244" width="9" height="228" rx="4.5" fill="#b3ada1" fill-opacity=".55"/>
+  </g>
+  <rect x="878" y="222" width="180" height="12" rx="6" fill="#d8d2c7" opacity=".55"/>
+  <!-- radiator pipes -->
+  <g fill="none" stroke="url(#copper3)" stroke-width="15" stroke-linecap="round">
+    <path d="M886 506V600Q886 630 858 630H806"/>
+    <path d="M1044 506V586Q1044 630 1072 630H1110"/>
+  </g>
+  <circle cx="886" cy="506" r="13" fill="#1b211e"/><circle cx="886" cy="506" r="6" fill="#e07a3f"/>
+  <circle cx="1044" cy="506" r="13" fill="#1b211e"/><circle cx="1044" cy="506" r="6" fill="#e07a3f"/>
+
+  <!-- flow arrows above pipe -->
+  <g fill="none" stroke="#e07a3f" stroke-width="5" stroke-linecap="round" marker-end="url(#arrowCopper)">
+    <path d="M142 342H262"/>
+    <path d="M602 342H722"/>
+  </g>
+  <g fill="none" stroke="#1b211e" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 8">
+    <path d="M292 342H590"/>
+  </g>
+
+  <!-- horizontal pipe left -->
+  <rect x="72" y="444" width="214" height="52" rx="16" fill="url(#copper3)"/>
+  <rect x="74" y="452" width="208" height="8" rx="4" fill="#ffffff" fill-opacity=".38"/>
+  <!-- collar left -->
+  <rect x="270" y="430" width="34" height="80" rx="10" fill="#c9763e" stroke="#7e431f" stroke-width="3"/>
+  <rect x="278" y="440" width="8" height="60" rx="4" fill="#ffffff" fill-opacity=".35"/>
+
+  <!-- cutaway pipe centre -->
+  <rect x="304" y="430" width="420" height="80" rx="26" fill="url(#water)" stroke="#1b211e" stroke-opacity=".55" stroke-width="4"/>
+  <!-- water wave highlights -->
+  <path d="M330 456Q370 440 410 456T490 456T570 456T650 456T706 456" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+  <!-- bubbles -->
+  <g fill="#ffffff" fill-opacity=".75">
+    <circle cx="366" cy="484" r="9"/><circle cx="398" cy="466" r="5"/><circle cx="436" cy="488" r="12"/><circle cx="462" cy="460" r="4.5"/>
+    <circle cx="512" cy="478" r="7"/><circle cx="558" cy="492" r="5"/><circle cx="586" cy="464" r="10"/><circle cx="632" cy="484" r="6"/><circle cx="672" cy="462" r="4"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2">
+    <circle cx="362" cy="480" r="3"/><circle cx="431" cy="483" r="4"/><circle cx="582" cy="460" r="3"/>
+  </g>
+  <!-- glass highlight -->
+  <rect x="322" y="440" width="384" height="18" rx="9" fill="url(#glass)"/>
+  <!-- collar right -->
+  <rect x="724" y="430" width="34" height="80" rx="10" fill="#c9763e" stroke="#7e431f" stroke-width="3"/>
+  <rect x="732" y="440" width="8" height="60" rx="4" fill="#ffffff" fill-opacity=".35"/>
+  <!-- pipe right to radiator -->
+  <rect x="758" y="444" width="92" height="52" rx="16" fill="url(#copper3)"/>
+  <rect x="760" y="452" width="88" height="8" rx="4" fill="#ffffff" fill-opacity=".38"/>
+
+  <!-- valve / gauge assembly above pipe -->
+  <rect x="490" y="366" width="48" height="66" rx="12" fill="#c9763e" stroke="#7e431f" stroke-width="3"/>
+  <rect x="500" y="378" width="9" height="42" rx="4.5" fill="#ffffff" fill-opacity=".32"/>
+  <!-- stem -->
+  <rect x="506" y="326" width="16" height="44" fill="#7e431f"/>
+  <!-- gauge -->
+  <g>
+    <circle cx="514" cy="300" r="54" fill="#1b211e" filter="url(#shadow3)"/>
+    <circle cx="514" cy="300" r="43" fill="#f7f3ec"/>
+    <circle cx="514" cy="300" r="43" fill="none" stroke="#1b211e" stroke-width="3"/>
+    <g stroke="#1b211e" stroke-opacity=".65" stroke-width="3" stroke-linecap="round">
+      <path d="M514 262V270"/><path d="M544 272L538 278"/><path d="M556 300H548"/><path d="M544 328L538 322"/><path d="M484 272L490 278"/><path d="M472 300H480"/><path d="M484 328L490 322"/>
+    </g>
+    <path d="M514 300L538 278" stroke="#e07a3f" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="514" cy="300" r="8" fill="#1b211e"/>
+    <path d="M486 316Q514 292 542 316" fill="none" stroke="#e07a3f" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- droplets under cutaway -->
+  <g fill="#7ea9a6">
+    <path d="M520 548C520 548 506 568 506 578A14 14 0 0 0 534 578C534 568 520 548 520 548Z"/>
+    <path d="M368 552C368 552 358 566 358 573A10 10 0 0 0 378 573C378 566 368 552 368 552Z" opacity=".7"/>
+    <path d="M678 558C678 558 669 571 669 577A9 9 0 0 0 687 577C687 571 678 558 678 558Z" opacity=".7"/>
+  </g>
+  <ellipse cx="520" cy="610" rx="46" ry="8" fill="#4f7d7b" opacity=".18"/>
+  <ellipse cx="520" cy="622" rx="26" ry="5" fill="#4f7d7b" opacity=".12"/>
+
+  <!-- thermometer / decorative dial left -->
+  <g transform="translate(150 170)">
+    <rect x="0" y="0" width="22" height="96" rx="11" fill="#f7f3ec" stroke="#1b211e" stroke-opacity=".55" stroke-width="3"/>
+    <rect x="6" y="34" width="10" height="56" rx="5" fill="#e07a3f"/>
+    <circle cx="11" cy="92" r="22" fill="#e07a3f"/>
+    <circle cx="11" cy="92" r="10" fill="#f7f3ec" fill-opacity=".7"/>
+  </g>
+
+  <!-- decorative marks -->
+  <g stroke="#1b211e" stroke-opacity=".36" stroke-width="2.5" stroke-linecap="round">
+    <path d="M108 96H132M120 84V108"/>
+    <path d="M1092 140H1110M1101 131V149"/>
+    <path d="M106 560H126M116 550V570"/>
+  </g>
+  <circle cx="114" cy="450" r="8" fill="#e07a3f"/>
+  <circle cx="1112" cy="356" r="6" fill="#1b211e" fill-opacity=".5"/>
+  <path d="M84 712H330" stroke="#1b211e" stroke-opacity=".16" stroke-width="2" stroke-linecap="round"/>
+  <path d="M84 730H220" stroke="#1b211e" stroke-opacity=".1" stroke-width="2" stroke-linecap="round"/>
+</svg>
