@@ -1,14 +1,14 @@
 /* ==========================================================================
-   TERMORA — interactions
+   Kombi Təmiri — interactions
    Header, mobile menu, language switch, scroll reveal, scroll spy, lightbox,
-   service pre-selection, WhatsApp request form, floating WhatsApp button.
+   WhatsApp order links, WhatsApp request form, theme switching.
    ========================================================================== */
 (function () {
   "use strict";
 
   var config = window.SITE_CONFIG || {
-    brand: "TERMORA",
-    siteUrl: "https://termora.az",
+    brand: "Kombi Təmiri",
+    siteUrl: "https://salimovskaasn-cloud.github.io/kombitemir",
     phoneDisplay: "+994 77 584 03 43",
     phoneHref: "tel:+994775840343",
     whatsappNumber: "994775840343",
@@ -104,7 +104,7 @@
       button.setAttribute("aria-pressed", button.getAttribute("data-theme-set") === theme ? "true" : "false");
     });
     if (themeColorMeta) {
-      themeColorMeta.setAttribute("content", theme === "light" ? "#fff8f1" : "#111413");
+      themeColorMeta.setAttribute("content", "#171512");
     }
   }
 
@@ -140,8 +140,8 @@
   var header = $("#site-header");
   var floatWa = $("#float-wa");
   var contactSection = $("#contact");
-  var navLinks = $$(".nav-pill__link[data-nav]");
-  var spySections = ["home", "services", "about", "gallery", "contact"]
+  var navLinks = $$(".nav__link[data-nav]");
+  var spySections = ["home", "services", "advantages", "about", "process", "gallery", "contact"]
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
   var contactInView = false;
@@ -284,9 +284,9 @@
 
   function trapMenuFocus(event) {
     if (!state.menuOpen || state.lightboxOpen || !menu || !menuToggle) return;
-    var focusables = [menuToggle].concat(menuLinks).filter(function (el) {
-      return el && el.offsetParent !== null;
-    });
+    var focusables = [menuToggle]
+      .concat($$("a[href], button:not([disabled])", menu))
+      .filter(function (el) { return el && el.offsetParent !== null; });
     if (!focusables.length) return;
     var first = focusables[0];
     var last = focusables[focusables.length - 1];
@@ -314,36 +314,25 @@
   }
 
   /* ======================================================================
-     Service card CTA → preselect form service and scroll to contact
+     Service card order buttons → direct WhatsApp chat with prefilled text
      ====================================================================== */
-  function initServiceCtas() {
-    var select = $("#service");
-    if (!select) return;
+  function serviceOrderHref(key) {
+    var tr = t();
+    var item = tr.services && tr.services.items ? tr.services.items[key] : null;
+    var title = item && item.title ? item.title : key;
+    var template = (tr.services && tr.services.orderMessage) || "Salam! \"{service}\" xidməti üçün sifariş vermək istəyirəm.";
+    return waHref(interpolate(template, { service: title }));
+  }
 
-    $$("[data-service]").forEach(function (button) {
-      button.addEventListener("click", function () {
-        var key = button.getAttribute("data-service");
-        var exists = Array.prototype.some.call(select.options, function (option) {
-          return option.value === key;
-        });
-        if (exists) {
-          select.value = key;
-          select.dispatchEvent(new Event("change", { bubbles: true }));
-          var field = select.closest(".field");
-          if (field) {
-            field.classList.add("is-highlight");
-            window.setTimeout(function () { field.classList.remove("is-highlight"); }, 2400);
-          }
-        }
-
-        var contact = $("#contact");
-        if (contact) {
-          contact.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
-        }
-        window.setTimeout(function () {
-          try { select.focus({ preventScroll: true }); } catch (error) { select.focus(); }
-        }, reduceMotion ? 0 : 620);
-      });
+  function refreshServiceOrders() {
+    var tr = t();
+    $$("[data-order-service]").forEach(function (link) {
+      var key = link.getAttribute("data-order-service");
+      var item = tr.services && tr.services.items ? tr.services.items[key] : null;
+      var title = item && item.title ? item.title : key;
+      link.setAttribute("href", serviceOrderHref(key));
+      var ariaTemplate = (tr.services && tr.services.orderAria) || "{service} — WhatsApp";
+      link.setAttribute("aria-label", interpolate(ariaTemplate, { service: title }));
     });
   }
 
@@ -689,6 +678,7 @@
      ====================================================================== */
   function onLanguageChange() {
     refreshWaLinks();
+    refreshServiceOrders();
     refreshFormLanguage();
     syncThemeControls();
     if (menuToggle) {
@@ -708,12 +698,12 @@
   function boot() {
     refreshPhoneLinks();
     refreshWaLinks();
+    refreshServiceOrders();
 
     initTheme();
     initLanguageSwitch();
     initReveal();
     initMenu();
-    initServiceCtas();
     initForm();
     initLightbox();
 

@@ -1,16 +1,39 @@
 {
-  "name": "TERMORA — İstilik və Santexnika",
-  "short_name": "TERMORA",
-  "description": "Bakıda istilik sistemləri, su qızdırıcıları, radiatorlar və santexnika xidmətləri.",
+  "name": "Kombi Təmiri — Kombi, İstilik və Santexnika",
+  "short_name": "Kombi Təmiri",
+  "description": "Bakıda kombi təmiri, quraşdırılması və təmizlənməsi, radiatorlar, boylerlər və santexnika xidmətləri.",
   "lang": "az",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0e1110",
-  "theme_color": "#111413",
+  "background_color": "#100f0d",
+  "theme_color": "#171512",
   "icons": [
-    { "src": "assets/icons/favicon-32.png", "sizes": "32x32", "type": "image/png" },
-    { "src": "assets/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "assets/icons/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }

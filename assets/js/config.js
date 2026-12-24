@@ -1,11 +1,11 @@
 /**
- * TERMORA — site configuration.
+ * Kombi Təmiri — site configuration.
  * Edit this file to change the phone number, WhatsApp number, brand or canonical domain.
  */
 window.SITE_CONFIG = Object.freeze({
-  brand: "TERMORA",
+  brand: "Kombi Təmiri",
   /** Canonical production URL (no trailing slash). Replace before deploying to your own domain. */
-  siteUrl: "https://termora.az",
+  siteUrl: "https://salimovskaasn-cloud.github.io/kombitemir",
   /** Shown on the page and used inside WhatsApp / SEO messages. */
   phoneDisplay: "+994 77 584 03 43",
   /** Used for tel: links (E.164 format). */
@@ -13,5 +13,5 @@ window.SITE_CONFIG = Object.freeze({
   /** WhatsApp number in international format without "+" or spaces (used for wa.me links). */
   whatsappNumber: "994775840343",
   defaultLanguage: "az",
-  languages: ["az", "ru", "en"],
+  languages: ["az", "ru", "en"]
 });

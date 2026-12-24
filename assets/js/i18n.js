@@ -1,16 +1,16 @@
 /* ==========================================================================
-   TERMORA — lightweight i18n engine (no dependencies)
+   Kombi Təmiri — lightweight i18n engine (no dependencies)
    - Centralized translations in assets/js/locales/{az,ru,en}.js
    - Applies text, HTML, alt, aria-label, placeholder and select options
    - Updates <title>, meta description, Open Graph, canonical, hreflang, JSON-LD
-   - Animated fade switch without page reload (?lang= + localStorage)
+   - Smooth fade switch without page reload (?lang= + history.replaceState)
    ========================================================================== */
 (function () {
   "use strict";
 
   var config = window.SITE_CONFIG || {
-    brand: "TERMORA",
-    siteUrl: "https://termora.az",
+    brand: "Kombi Təmiri",
+    siteUrl: "https://salimovskaasn-cloud.github.io/kombitemir",
     phoneDisplay: "+994 77 584 03 43",
     defaultLanguage: "az",
     languages: ["az", "ru", "en"]
@@ -18,7 +18,7 @@
   var translations = window.TRANSLATIONS || {};
   var languages = config.languages || ["az", "ru", "en"];
   var defaultLanguage = config.defaultLanguage || "az";
-  var storageKey = "termora-lang";
+  var storageKey = "kombi-lang";
   var root = document.documentElement;
   var currentLang = defaultLanguage;
   var switching = false;
@@ -33,7 +33,7 @@
     return typeof lang === "string" && languages.indexOf(lang) > -1 && !!translations[lang];
   }
 
-  /** Resolve "services.items.boiler-install.title" inside a translation object. */
+  /** Resolve "services.items.kombi-clean.title" inside a translation object. */
   function lookup(lang, path) {
     var dict = translations[lang];
     if (!dict) return undefined;
@@ -135,16 +135,16 @@
       if (typeof value === "string") nodes[i].setAttribute("aria-label", value);
     }
 
-    nodes = document.querySelectorAll("[data-i18n-placeholder]");
-    for (i = 0; i < nodes.length; i++) {
-      value = lookup(currentLang, nodes[i].getAttribute("data-i18n-placeholder"));
-      if (typeof value === "string") nodes[i].setAttribute("placeholder", value);
-    }
-
     nodes = document.querySelectorAll("[data-i18n-title]");
     for (i = 0; i < nodes.length; i++) {
       value = lookup(currentLang, nodes[i].getAttribute("data-i18n-title"));
       if (typeof value === "string") nodes[i].setAttribute("title", value);
+    }
+
+    nodes = document.querySelectorAll("[data-i18n-placeholder]");
+    for (i = 0; i < nodes.length; i++) {
+      value = lookup(currentLang, nodes[i].getAttribute("data-i18n-placeholder"));
+      if (typeof value === "string") nodes[i].setAttribute("placeholder", value);
     }
 
     /* Gallery buttons get a descriptive localized label.
@@ -221,7 +221,7 @@
           item["@id"] = base + "#business";
           item.telephone = String(config.phoneHref || "").replace(/^tel:/, "");
           item.image = base + "assets/images/og-cover.jpg";
-          item.logo = base + "assets/icons/apple-touch-icon.png";
+          item.logo = base + "assets/icons/icon-512.png";
           item.areaServed = { "@type": "City", name: currentLang === "en" ? "Baku" : (currentLang === "ru" ? "Баку" : "Bakı") };
           item.address = {
             "@type": "PostalAddress",
@@ -254,7 +254,6 @@
     if (!isSupported(lang)) lang = defaultLanguage;
     currentLang = lang;
     var t = translations[lang];
-    meta = meta || {};
 
     root.setAttribute("lang", lang);
     applyTextNodes(t);
@@ -299,26 +298,26 @@
       return true;
     }
 
-    /* Fade out → swap text → fade in */
+    /* Fade out → swap all text → fade back in */
     switching = true;
     var token = ++switchToken;
     root.classList.add("is-switching");
     window.setTimeout(function () {
       if (token !== switchToken) return;
       commit();
-      /* Short pause lets the browser paint the swapped text while fully faded out. */
+      /* Let the browser paint the swapped copy while fully faded out. */
       window.setTimeout(function () {
         if (token !== switchToken) return;
         root.classList.remove("is-switching");
         switching = false;
-      }, 40);
-    }, 170);
+      }, 50);
+    }, 220);
     /* Safety: never leave the page faded out. */
     window.setTimeout(function () {
       if (token !== switchToken) return;
       root.classList.remove("is-switching");
       switching = false;
-    }, 900);
+    }, 1200);
     return true;
   }
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://termora.az/sitemap.xml
+Sitemap: https://salimovskaasn-cloud.github.io/kombitemir/sitemap.xml
